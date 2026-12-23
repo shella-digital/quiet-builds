@@ -1,0 +1,15 @@
+{
+ "object":"a scratched copper colander",
+ "result":"a starry patio lantern",
+ "scene":"Blue workbench, cedar fence, indigo apron, small crescent dent beside the left handle",
+ "shots":[
+ [2,"Turn the colander toward the lens to reveal the crescent dent","metal tap"],
+ [3,"Brush dust from the perforations in close-up","bristle sweep"],
+ [3,"Polish the copper rim with a linen cloth","cloth rub"],
+ [3,"Set a small battery LED puck on a slate coaster","soft click"],
+ [3,"Lower the inverted colander over the unlit puck","metal on slate"],
+ [3,"Dim the garden lights at dusk, keeping the camera fixed","garden ambience"],
+ [3,"Press the remote and reveal warm dots through the tiny holes","switch click"],
+ [5,"Pull back slowly to show the patio lantern and dotted light on the table","evening crickets"]
+ ]
+}
